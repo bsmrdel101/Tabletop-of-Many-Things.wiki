@@ -1,0 +1,1 @@
+Macros are small automated systems that users can create for their game.
