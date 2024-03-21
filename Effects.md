@@ -1,0 +1,1 @@
+Effects are special statuses applied to creatures that can modify others or their own creature data in unique ways.
