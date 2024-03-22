@@ -34,3 +34,25 @@ if (num1 + num2 == 15) {
   print "result is not 15"
 }
 ```
+
+## Triggers
+These are the events that start the program. You can use a colon to listen for a more specific event.
+- onLoad
+- onMsg
+- onRoll
+- onAtk
+- onDmg
+- 
+
+## Sub Triggers
+More specific types of conditionals that can be applied to certain trigger events.
+Example:
+```
+<onAtk:dealtByPlayer> // Executes when any player attacks
+<onAtk:dealtByPlayer:name(Gillion)> // Executes when specific player attacks
+<onAtk:recievedByPlayer:tag(#infected)> // Executes when player with tag is attacked
+```
+- dealtByPlayer
+- recievedByPlayer
+- name(NAME)
+- tag(#TAG)
