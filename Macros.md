@@ -49,7 +49,6 @@ if (num1 + num2 == 15) {
 - npc
 - creature // Can be either player or npc
 - item
-- team(ALLY || ENEMY || NEUTRAL)
 - name(NAME)
 - tag(#TAG)
 
@@ -58,11 +57,30 @@ Example:
 The `find` method will search for all of something.
 Using `find` will expose the `data` variable, which is equal to the current thing being filtered.
 In this case `data` equals the current creature data during an iteration.
-```
-// sets variable equal to an array of creatures with half hp
+```js
+// sets variable equal to an array of creatures with 50 max hp
+var halfHealthCreatures = find(creature.maxHp(50))
+
+// sets variable equal to an array of creatures with half or less hp
 var halfHealthCreatures = find(creature.hp(<= data / 2))
 ```
-- 
+- hp(NUMBER || EXPRESSION)
+- maxHp(NUMBER || EXPRESSION)
+- tempHp(NUMBER || EXPRESSION)
+- ac(NUMBER || EXPRESSION)
+- type(STRING)
+- team(ALLY || ENEMY || NEUTRAL)
+- size(NUMBER)
+- align(LG || CN || CG || etc...)
+- ability(NUMBER || EXPRESSION) // Selects any ability that returns true
+- str(NUMBER || EXPRESSION)
+- dex(NUMBER || EXPRESSION)
+- con(NUMBER || EXPRESSION)
+- int(NUMBER || EXPRESSION)
+- wis(NUMBER || EXPRESSION)
+- char(NUMBER || EXPRESSION)
+- speed(STRING, NUMBER || EXPRESSION)
+- cr(NUMBER || EXPRESSION)
 
 ## Triggers
 These are the events that start the program. You can use a colon to listen for a more specific event.
