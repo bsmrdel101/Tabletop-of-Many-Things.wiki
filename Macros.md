@@ -16,6 +16,7 @@ tag #specialSword
 
 // Apply tag to item
 longsword.tags.add(#specialSword)
+
 // Can select item
 var specialSword = find(#specialSword)
 
