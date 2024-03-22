@@ -24,6 +24,13 @@ print specialSword
 ```
 
 ## Conditionals
+|| -> OR
+&& -> AND
+== -> IS EQUAL
+<  -> LESS THAN
+>  -> GREATER THAN
+<= -> LESS THAN OR EQUAL
+>= -> GREATER THAN OR EQUAL
 ```js
 var num1 = 10
 var num2 = 5
@@ -42,7 +49,8 @@ These are the events that start the program. You can use a colon to listen for a
 - onRoll
 - onAtk
 - onDmg
-- 
+- onItem
+- onCharacter
 
 ## Sub Triggers
 More specific types of conditionals that can be applied to certain trigger events.
@@ -54,5 +62,6 @@ Example:
 ```
 - dealtByPlayer
 - recievedByPlayer
+- team(ALLY || ENEMY || NEUTRAL)
 - name(NAME)
 - tag(#TAG)
