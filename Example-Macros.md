@@ -1,31 +1,31 @@
 ## Great Weapon Master Feat
 ```js
-params: roll
+params: roll;
 <onDmg:dealtByPlayer.name("Boblin")>
 
 if (roll.total <= 2) {
-  roll.reroll()
+  roll.reroll();
 }
 ```
 
 ## Flanking
 ```js
-params: attacker, target
+params: attacker, target;
 <onAtk:dealtByCreature>
 
-var nearbyTokens = find(token.nextTo(target.token))
+var nearbyTokens = find(token.nextTo(target.token));
 
-var i = 0
-var x = 0
+var i = 0;
+var x = 0;
 while (i < nearbyTokens.length) {
-  var dist = target.token.size + 1
-  var token = nearbyTokens[i]
+  var dist = target.token.size + 1;
+  var token = nearbyTokens[i];
   while (x < nearbyTokens.length) {
-    var otherToken = nearbyTokens[x]
+    var otherToken = nearbyTokens[x];
     if (token != otherToken) {
       if (otherToken.occupies(token.x + dist, token.y + dist)) {
-        attacker.applyAdv(1)
-        shutdown()
+        attacker.applyAdv(1);
+        shutdown();
       }
     }
   }
