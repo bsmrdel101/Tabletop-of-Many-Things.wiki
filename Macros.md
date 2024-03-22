@@ -81,6 +81,12 @@ var halfHealthCreatures = find(creature.hp(<= data / 2))
 - char(NUMBER || EXPRESSION)
 - speed(STRING, NUMBER || EXPRESSION)
 - cr(NUMBER || EXPRESSION)
+- inventory // Gets array of player inventory
+
+### Item Specific Selectors
+- type(STRING)
+- lbs(NUMBER || EXPRESSION)
+- rarity(STRING)
 
 ## Triggers
 These are the events that start the program. You can use a colon to listen for a more specific event.
@@ -96,6 +102,11 @@ Example
 - onDmg
 - onItem
 - onCharacter
+- onTokenMove
+- onTurnStart
+- onTurnEnd
+- onRoundStart
+- onRoundEnd
 
 ## Sub Triggers
 More specific types of conditionals that can be applied to certain trigger events. Multi-conditional sub triggers are seperated by a period.
@@ -110,4 +121,8 @@ Example:
 ```
 - dealtByPlayer
 - recievedByPlayer
+- dealtByNpc
+- recievedByNpc
+- dealtByCreature
+- recievedByCreature
 - at(SELECTOR)
