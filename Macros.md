@@ -113,7 +113,7 @@ More specific types of conditionals that can be applied to certain trigger event
 Example:
 ```html
 <onAtk:dealtByPlayer> // Executes when any player attacks
-<onAtk:dealtByPlayer.name(Gillion)> // Executes when specific player attacks
+<onAtk:dealtByPlayer.name("Gillion")> // Executes when specific player attacks
 <onAtk:recievedByPlayer.tag(#infected)> // Executes when player with tag is attacked
 
 <onDmg:dealtByNpc.team(enemy)> // Executes when an enemy deals damage
