@@ -1,7 +1,7 @@
 Macros are small automated systems that users can create for their game. You can write them with a small scripting language I made called Mithril.
 
 ## Variables
-```
+```js
 var myName = "BEAN"
 print myName
 ```
@@ -24,7 +24,7 @@ print specialSword
 ```
 
 ## Conditionals
-```
+```js
 var num1 = 10
 var num2 = 5
 
@@ -47,7 +47,7 @@ These are the events that start the program. You can use a colon to listen for a
 ## Sub Triggers
 More specific types of conditionals that can be applied to certain trigger events.
 Example:
-```
+```html
 <onAtk:dealtByPlayer> // Executes when any player attacks
 <onAtk:dealtByPlayer:name(Gillion)> // Executes when specific player attacks
 <onAtk:recievedByPlayer:tag(#infected)> // Executes when player with tag is attacked
