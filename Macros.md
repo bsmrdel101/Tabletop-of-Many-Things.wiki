@@ -48,9 +48,21 @@ if (num1 + num2 == 15) {
 - player
 - npc
 - creature // Can be either player or npc
+- item
 - team(ALLY || ENEMY || NEUTRAL)
 - name(NAME)
 - tag(#TAG)
+
+### Creature Specific Selectors
+Example:
+The `find` method will search for all of something.
+Using `find` will expose the `data` variable, which is equal to the current thing being filtered.
+In this case `data` equals the current creature data during an iteration.
+```
+// sets variable equal to an array of creatures with half hp
+var halfHealthCreatures = find(creature.hp(<= data / 2))
+```
+- 
 
 ## Triggers
 These are the events that start the program. You can use a colon to listen for a more specific event.
