@@ -22,3 +22,14 @@ var specialSword = find(#specialSword)
 
 print specialSword
 ```
+
+## Conditionals
+```
+var num1 = 10
+var num2 = 5
+if (num1 + num2 == 15) {
+  print "result is 15"
+} else {
+  print "result is not 15"
+}
+```
