@@ -44,8 +44,21 @@ if (num1 + num2 == 15) {
 }
 ```
 
+## Selectors
+- player
+- npc
+- creature // Can be either player or npc
+- team(ALLY || ENEMY || NEUTRAL)
+- name(NAME)
+- tag(#TAG)
+
 ## Triggers
 These are the events that start the program. You can use a colon to listen for a more specific event.
+Example
+```
+<onLoad> // Executes code once when the game has loaded
+<onRoll> // Executes when any dice is rolled
+```
 - onLoad
 - onMsg
 - onRoll
@@ -55,15 +68,16 @@ These are the events that start the program. You can use a colon to listen for a
 - onCharacter
 
 ## Sub Triggers
-More specific types of conditionals that can be applied to certain trigger events.
+More specific types of conditionals that can be applied to certain trigger events. Multi-conditional sub triggers are seperated by a period.
 Example:
 ```html
 <onAtk:dealtByPlayer> // Executes when any player attacks
-<onAtk:dealtByPlayer:name(Gillion)> // Executes when specific player attacks
-<onAtk:recievedByPlayer:tag(#infected)> // Executes when player with tag is attacked
+<onAtk:dealtByPlayer.name(Gillion)> // Executes when specific player attacks
+<onAtk:recievedByPlayer.tag(#infected)> // Executes when player with tag is attacked
+
+<onDmg:dealtByNpc.team(enemy)> // Executes when an enemy deals damage
+<onDmg:dealtByNpc.team(enemy):at(player.tag(#leader))> // Executes when an enemy deals damage to a player with the tag leader.
 ```
 - dealtByPlayer
 - recievedByPlayer
-- team(ALLY || ENEMY || NEUTRAL)
-- name(NAME)
-- tag(#TAG)
+- at(SELECTOR)
