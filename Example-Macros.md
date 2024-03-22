@@ -1,7 +1,7 @@
 ## Great Weapon Master Feat
-```jsx
+```js
 params: roll
-<onDmg:dealtByPlayer.name(Boblin)>
+<onDmg:dealtByPlayer.name("Boblin")>
 
 if (roll.total <= 2) {
   roll.reroll()
