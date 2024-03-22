@@ -2,8 +2,8 @@ Macros are small automated systems that users can create for their game. You can
 
 ## Variables
 ```js
-var myName = "BEAN"
-print myName
+var myName = "BEAN";
+print myName;
 ```
 
 ## Tags
@@ -12,15 +12,15 @@ Tags are a unique identifier that can be applied to any instance of a token, ite
 Example:
 ```
 // Create new tag
-tag #specialSword
+tag #specialSword;
 
 // Apply tag to item
-longsword.tags.add(#specialSword)
+longsword.tags.add(#specialSword);
 
 // Can select item
-var specialSword = find(#specialSword)
+var specialSword = find(#specialSword);
 
-print specialSword
+print specialSword;
 ```
 
 ## Conditionals
@@ -34,13 +34,13 @@ print specialSword
 >=  ->  GREATER THAN OR EQUAL
 ```
 ```js
-var num1 = 10
-var num2 = 5
+var num1 = 10;
+var num2 = 5;
 
 if (num1 + num2 == 15) {
-  print "result is 15"
+  print "result is 15";
 } else {
-  print "result is not 15"
+  print "result is not 15";
 }
 ```
 
@@ -60,10 +60,10 @@ Using `find` will expose the `data` variable, which is equal to the current thin
 In this case `data` equals the current creature data during an iteration.
 ```js
 // sets variable equal to an array of creatures with 50 max hp
-var halfHealthCreatures = find(creature.maxHp(50))
+var halfHealthCreatures = find(creature.maxHp(50));
 
 // sets variable equal to an array of creatures with half or less hp
-var halfHealthCreatures = find(creature.hp(<= data / 2))
+var halfHealthCreatures = find(creature.hp(<= data / 2));
 ```
 - hp(NUMBER || EXPRESSION)
 - maxHp(NUMBER || EXPRESSION)
