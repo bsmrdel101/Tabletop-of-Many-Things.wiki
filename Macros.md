@@ -127,3 +127,13 @@ Example:
 - dealtByCreature
 - recievedByCreature
 - at(SELECTOR)
+
+## Params
+Parameters that can be passed in depending on the trigger inside the script.
+- roll
+- attacker
+- target
+- player
+- creature
+- item
+- msg
