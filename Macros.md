@@ -85,7 +85,7 @@ var halfHealthCreatures = find(creature.hp(<= data / 2))
 ## Triggers
 These are the events that start the program. You can use a colon to listen for a more specific event.
 Example
-```
+```html
 <onLoad> // Executes code once when the game has loaded
 <onRoll> // Executes when any dice is rolled
 ```
