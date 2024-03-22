@@ -13,7 +13,6 @@ if (roll.total <= 2) {
 params: attacker, target
 <onAtk:dealtByCreature>
 
-var advCount = 0
 var nearbyTokens = find(token.nextTo(target.token))
 
 var i = 0
@@ -25,11 +24,10 @@ while (i < nearbyTokens.length) {
     var otherToken = nearbyTokens[x]
     if (token != otherToken) {
       if (otherToken.occupies(token.x + dist, token.y + dist)) {
-        advCount += 1
+        attacker.applyAdv(1)
+        shutdown()
       }
     }
   }
-
-  attacker.applyAdv(advCount)
 }
 ```
