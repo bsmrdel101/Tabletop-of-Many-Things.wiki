@@ -12,8 +12,12 @@ Tags are a unique identifier that can be applied to any instance of a token, ite
 Example:
 ```css
 // Create new tag
-tag specialSword
+tag #specialSword
 
 // Apply tag to item
-longsword.tags.add(specialSword)
+longsword.tags.add(#specialSword)
+// Can select item
+var specialSword = find(#specialSword)
+
+print specialSword
 ```
