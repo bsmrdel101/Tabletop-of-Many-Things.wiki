@@ -24,13 +24,15 @@ print specialSword
 ```
 
 ## Conditionals
-|| -> OR
-&& -> AND
-== -> IS EQUAL
-<  -> LESS THAN
->  -> GREATER THAN
-<= -> LESS THAN OR EQUAL
->= -> GREATER THAN OR EQUAL
+```
+||  ->  OR
+&&  ->  AND
+==  ->  IS EQUAL
+<   ->  LESS THAN
+>   ->  GREATER THAN
+<=  ->  LESS THAN OR EQUAL
+>=  ->  GREATER THAN OR EQUAL
+```
 ```js
 var num1 = 10
 var num2 = 5
