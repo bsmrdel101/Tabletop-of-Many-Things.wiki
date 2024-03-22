@@ -1,7 +1,7 @@
 Macros are small automated systems that users can create for their game. You can write them with a small scripting language I made called Mithril.
 
 ## Variables
-```css
+```p
 var myName = "BEAN"
 print myName
 ```
@@ -10,7 +10,7 @@ print myName
 Tags are a unique identifier that can be applied to any instance of a token, item, npc, etc. It allows you to select the data connected to the tag.
 
 Example:
-```css
+```p
 // Create new tag
 tag #specialSword
 
