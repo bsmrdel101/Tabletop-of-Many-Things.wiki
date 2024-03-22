@@ -49,6 +49,7 @@ if (num1 + num2 == 15) {
 - npc
 - creature // Can be either player or npc
 - item
+- token
 - name(NAME)
 - tag(#TAG)
 
