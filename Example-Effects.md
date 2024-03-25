@@ -1,6 +1,6 @@
 ## Rage
 ```js
-MAGIC_RESIST(piercing, slashing, bludgeoning);
+RESIST_NONMAGIC(piercing, slashing, bludgeoning);
 DMG(2);
 ADV_SAVE(str);
 ```
