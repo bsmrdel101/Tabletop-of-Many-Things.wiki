@@ -10,7 +10,7 @@ ADV_SAVE(str);
 expends: longRest;
 levels: 6
 
-// Effect levels are not additive, unless specified with "INCLUDE()"
+// Effect levels are not additive, unless specified with "INCLUDE()" or set "additive: true" and the top
 (1) {
   DIS_SKILL(all);
 }
