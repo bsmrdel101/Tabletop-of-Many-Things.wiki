@@ -62,3 +62,13 @@ if (spell.tag == #decaying-spell#) {
   }
 }
 ```
+
+## Lucky Feat
+```js
+params: roll;
+<onRoll:byPlayer(#lucky#)>
+
+if (roll.roll == 1) {
+  roll.reroll();
+}
+```
