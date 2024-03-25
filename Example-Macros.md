@@ -31,3 +31,19 @@ while (i < nearbyTokens.length) {
   }
 }
 ```
+
+## Sphere of Spores
+```js
+params: token;
+<onTokenMove>
+
+var targets = token.tokensInRadius(15);
+
+var i = 0;
+while (i < targets.length) {
+  var target = targets[i];
+  if (target.team == "Enemy" && target.isCreature()) {
+    target.damage(1d6 + token.player.level);
+  }
+}
+```
