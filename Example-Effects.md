@@ -11,7 +11,9 @@ expends: longRest;
 levels: 6;
 additive: true;
 
-// Effect levels are not additive, unless specified with "additive: true"
+// Effect levels are not additive by default
+// This means effects from higher levels don't have the effects of previous levels
+// You can set "additive: true" to overwrite this behavior 
 (1) {
   DIS_SKILL(all);
 }
