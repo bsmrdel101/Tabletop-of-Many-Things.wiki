@@ -8,17 +8,17 @@ print myName;
 
 ## Tags
 Tags are a unique identifier that can be applied to any instance of a token, item, npc, etc. It allows you to select the data connected to the tag.
-
+You can programmatically create and assign tags, or you can manually assign them yourself in the UI.
 Example:
 ```
 // Create new tag
-tag #specialSword;
+tag specialSwordTag;
 
 // Apply tag to item
-longsword.tags.add(#specialSword);
+longsword.tags.add(#specialSwordTag#);
 
 // Can select item
-var specialSword = find(#specialSword);
+var specialSword = find(#specialSwordTag#);
 
 print specialSword;
 ```
@@ -51,7 +51,7 @@ if (num1 + num2 == 15) {
 - item
 - token
 - name(NAME)
-- tag(#TAG)
+- tag(#TAG#)
 
 ### Creature Specific Selectors
 Example:
@@ -110,12 +110,12 @@ Example
 - onRoundEnd
 
 ## Sub Triggers
-More specific types of conditionals that can be applied to certain trigger events. Multi-conditional sub triggers are seperated by a period.
+More specific types of conditionals that can be applied to certain trigger events. Multi-conditional sub triggers are separated by a period.
 Example:
 ```html
 <onAtk:dealtByPlayer> // Executes when any player attacks
 <onAtk:dealtByPlayer.name("Gillion")> // Executes when specific player attacks
-<onAtk:recievedByPlayer.tag(#infected)> // Executes when player with tag is attacked
+<onAtk:recievedByPlayer.tag(#infected#)> // Executes when player with tag is attacked
 
 <onDmg:dealtByNpc.team(enemy)> // Executes when an enemy deals damage
 ```
