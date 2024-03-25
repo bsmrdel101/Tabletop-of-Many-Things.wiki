@@ -89,6 +89,11 @@ var halfHealthCreatures = find(creature.hp(<= data / 2));
 - lbs(NUMBER || EXPRESSION)
 - rarity(STRING)
 
+## Built-in Functions
+- shutdown()
+- find(SELECTOR) -> any data
+- roll(STRING) -> roll
+
 ## Triggers
 These are the events that start the program. You can use a colon to listen for a more specific event.
 Example
