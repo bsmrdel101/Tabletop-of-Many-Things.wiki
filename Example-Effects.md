@@ -14,13 +14,13 @@ additive: true;
 // Effect levels are not additive by default
 // This means effects from higher levels don't have the effects of previous levels
 // You can set "additive: true" to overwrite this behavior 
-(1) {
+@1 {
   DIS_SKILL(all);
 }
-(2) {
+@2 {
   creature.reduceSpeed(creature.speed / 2);
 }
-(3) {
+@3 {
 
 }
 ```
