@@ -47,3 +47,18 @@ while (i < targets.length) {
   }
 }
 ```
+
+## Decaying
+```js
+params: player, targets, spell;
+<onPlayerCastSpell>
+
+if (spell.tag == #decaying-spell#) {
+  var save = target.invokeSave("con", player.spellSave);
+  if (save) {
+    target.getEffect("Decaying").reduceLevel(1);
+  } else {
+    target.getEffect("Decaying").addLevel(1);
+  }
+}
+```
