@@ -8,17 +8,17 @@ ADV_SAVE(str);
 ## Exhaustion
 ```js
 expends: longRest;
-levels: 6
+levels: 6;
+additive: true;
 
-// Effect levels are not additive, unless specified with "INCLUDE()" or set "additive: true" and the top
+// Effect levels are not additive, unless specified with "additive: true"
 (1) {
   DIS_SKILL(all);
 }
 (2) {
-  INCLUDE(1);
   creature.reduceSpeed(creature.speed / 2);
 }
 (3) {
-  INCLUDE(<2);
+
 }
 ```
