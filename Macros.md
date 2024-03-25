@@ -118,7 +118,6 @@ Example:
 <onAtk:recievedByPlayer.tag(#infected)> // Executes when player with tag is attacked
 
 <onDmg:dealtByNpc.team(enemy)> // Executes when an enemy deals damage
-<onDmg:dealtByNpc.team(enemy):at(player.tag(#leader))> // Executes when an enemy deals damage to a player with the tag leader.
 ```
 - dealtByPlayer
 - recievedByPlayer
