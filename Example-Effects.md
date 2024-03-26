@@ -30,15 +30,18 @@ additive: true;
 
 ## Poisoned
 ```js
-DISADV(all);
+DISADV();
 ```
 
 ## Mage Armor
 ```js
-expend: longRest; AC(13 + DEX)
+expend: longRest;
+AC(13 + DEX);
 ```
 
 ## Reckless Attack
 ```js
-expend: nextTurnStart; ADV; GIVE_ADV
+expend: nextTurnStart;
+ADV();
+GIVE_ADV();
 ```
