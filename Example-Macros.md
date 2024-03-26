@@ -75,7 +75,7 @@ if (roll.roll == 1) {
 
 ## Lay on Hands
 First create two variables on the player character sheet.
-`layOnHandsMax = LVL * 10`
+`layOnHandsMax = CLASS_LVL("paladin") * 10`
 `layOnHandsPool = layOnHandsMax`
 
 Then connect your macro to the custom button.
