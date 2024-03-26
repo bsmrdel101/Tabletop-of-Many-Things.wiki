@@ -30,7 +30,7 @@ additive: true;
 
 ## Poisoned
 ```js
-  DISADV(all);
+DISADV(all);
 ```
 
 ## Mage Armor
