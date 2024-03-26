@@ -98,3 +98,15 @@ params: creature
 
 creature.vars["layOnHandsPool"] = creature.vars["layOnHandsMax"];
 ```
+
+## Close Quarters Ranged Attack
+```js
+params: creature, target;
+<onAtk:dealtByCreature>
+
+var nearbyTokens = find(token.nextTo(creature.token));
+
+if (nearbyTokens.length > 0) {
+  creature.effects.add(DISADV(ranged));
+}
+```
