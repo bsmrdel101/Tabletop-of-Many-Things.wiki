@@ -1,3 +1,6 @@
+Not putting `expends` into your effect will default to allowing the user to input the duration.
+You can set `expends: never;` to have it forever.
+
 ## Rage
 ```js
 RESIST_NONMAGIC(piercing, slashing, bludgeoning);
@@ -23,4 +26,9 @@ additive: true;
 @3 {
 
 }
+```
+
+## Poisoned
+```js
+  DISADV(all);
 ```
