@@ -32,3 +32,13 @@ additive: true;
 ```js
   DISADV(all);
 ```
+
+## Mage Armor
+```js
+expend: longRest; AC(13 + DEX)
+```
+
+## Reckless Attack
+```js
+expend: nextTurnStart; ADV; GIVE_ADV
+```
