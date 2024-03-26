@@ -72,3 +72,29 @@ if (roll.roll == 1) {
   roll.reroll();
 }
 ```
+
+## Lay on Hands
+First create two variables on the player character sheet.
+`layOnHandsMax = LVL * 10`
+`layOnHandsPool = layOnHandsMax`
+
+Then connect your macro to the custom button.
+```js
+params: creature, targets, btn;
+<onBtnClick>
+
+var i = 0;
+while (i < targets.length) {
+  if (creature.vars["layOnHandsPool"] - btn.data >= 0) {
+    targets[i].heal(btn.data);
+  }
+}
+creature.vars["layOnHandsPool"] -= btn.data;
+```
+You can also create a macro to reset the layOnHandsPool on a long rest.
+```js
+params: creature
+<onLongRest:player.class("paladin")>
+
+creature.vars["layOnHandsPool"] = creature.vars["layOnHandsMax"];
+```
