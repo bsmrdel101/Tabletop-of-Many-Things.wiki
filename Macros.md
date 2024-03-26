@@ -5,6 +5,9 @@ Macros are small automated systems that users can create for their game. You can
 var myName = "BEAN";
 print myName;
 ```
+Creatures are also able to have variables added to them through the UI.
+Example: Adding `layOnHandsPool = 15` to a player inside the character sheet UI.
+This could be accessed in a macro like `player.vars["layOnHandsPool"]`
 
 ## Tags
 Tags are a unique identifier that can be applied to any instance of a token, item, npc, etc. It allows you to select the data connected to the tag.
