@@ -110,3 +110,10 @@ if (nearbyTokens.length > 0) {
   creature.effects.add(DISADV(ranged));
 }
 ```
+
+## Order of Scribes Telekinesis Shove
+```js
+<onAfterAtk:dealtByCreature>
+
+target.pos = pickGridLocation({ origin: target.pos, distance: 1 });
+```
