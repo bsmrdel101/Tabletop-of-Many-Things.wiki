@@ -1,6 +1,6 @@
 ## Great Weapon Master Feat
 ```js
-params: roll;
+// params: roll;
 <onDmg:dealtByPlayer.name("Boblin")>
 
 if (roll.total <= 2) {
@@ -10,7 +10,7 @@ if (roll.total <= 2) {
 
 ## Flanking
 ```js
-params: attacker, target;
+// params: attacker, target;
 <onAtk:dealtByCreature>
 
 var nearbyTokens = find(token.nextTo(target.token));
@@ -34,7 +34,7 @@ while (i < nearbyTokens.length) {
 
 ## Sphere of Spores
 ```js
-params: token;
+// params: token;
 <onTokenMove>
 
 var targets = token.tokensInRadius(15);
@@ -50,7 +50,7 @@ while (i < targets.length) {
 
 ## Decaying
 ```js
-params: player, targets, spell;
+// params: player, targets, spell;
 <onPlayerCastSpell>
 
 if (spell.tag == #decaying-spell#) {
@@ -65,7 +65,7 @@ if (spell.tag == #decaying-spell#) {
 
 ## Lucky Feat
 ```js
-params: roll;
+// params: roll;
 <onRoll:byPlayer(#lucky#)>
 
 if (roll.roll == 1) {
@@ -74,35 +74,35 @@ if (roll.roll == 1) {
 ```
 
 ## Lay on Hands
-First create two variables on the player character sheet.
+First manually create two variables on the player character sheet and a custom button.
 `layOnHandsMax = CLASS_LVL("paladin") * 10`
 `layOnHandsPool = layOnHandsMax`
 
 Then connect your macro to the custom button.
 ```js
-params: creature, targets, btn;
+// params: creature, targets, btn;
 <onBtnClick>
 
 var i = 0;
 while (i < targets.length) {
-  if (creature.vars["layOnHandsPool"] - btn.data >= 0) {
-    targets[i].heal(btn.data);
+  if (creature.vars.layOnHandsPool - btn.data.amount >= 0) {
+    targets[i].heal(btn.data.amount);
   }
 }
-creature.vars["layOnHandsPool"] -= btn.data;
+creature.vars.layOnHandsPool -= btn.data.amount;
 ```
 You can also create a macro to reset the layOnHandsPool on a long rest.
 ```js
 params: creature
 <onLongRest:player.class("paladin")>
 
-creature.vars["layOnHandsPool"] = creature.vars["layOnHandsMax"];
+creature.vars.layOnHandsPool = creature.vars.layOnHandsMax;
 ```
 
 ## Close Quarters Ranged Attack
 ```js
-params: creature, target;
-<onAtk:dealtByCreature>
+// params: creature, target;
+<onBeforeAtk:dealtByCreature>
 
 var nearbyTokens = find(token.nextTo(creature.token));
 
