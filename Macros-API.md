@@ -1,19 +1,17 @@
 # Game
-*GET*
+### GET
 - `getGame()` -> Game
 - `getUsers()` -> User[]
 
 
 # Characters
-*GET*
+### GET
 - `getAllCharacters()` -> Character[]
 - `getCharacter(selector: string)` -> Character
-
-*PUT*
-
+### PUT
 - `editCharacter(character: Character)` -> void
 
 
 # Creatures
-
+### GET
 - ``
