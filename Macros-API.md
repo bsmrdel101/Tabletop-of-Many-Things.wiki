@@ -24,4 +24,5 @@
 - `Creature.modifyAC(amount: number)` -> void
 - `Creature.modifyInit(amount: number)` -> void
 - `Creature.applyEffect(effect: Effect, duration?: number)` -> void
-- `Creature.invokeSave(type: string, dc?: number)` -> void
+- `Creature.invokeSave(type: string, dc?: number)` -> boolean
+- `Creature.invokeCheck(type: string, dc?: number)` -> boolean
