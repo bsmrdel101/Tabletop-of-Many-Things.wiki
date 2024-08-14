@@ -1,12 +1,15 @@
 # Game
 - `getGame()` -> Game
 - `getUsers()` -> User[]
+- `shortRest()` -> void
+- `longRest()` -> void
 
 
 # Characters
 - `getAllCharacters()` -> Character[]
 - `getCharacter(selector: string)` -> Character
 - `Character.grantXp(amount: number)` -> void
+- `Creature.inspire(amount?: number = 1)` -> void
 
 
 # Creatures
@@ -17,5 +20,8 @@
 - `Creature.temp(amount: number)` -> void
 - `Creature.damageMaxHp(amount: number)` -> void
 - `Creature.damageAbility(type: string, amount: number)` -> void
-
-
+- `Creature.overrideAbility(type: string, amount: number)` -> void
+- `Creature.modifyAC(amount: number)` -> void
+- `Creature.modifyInit(amount: number)` -> void
+- `Creature.applyEffect(effect: Effect, duration?: number)` -> void
+- `Creature.invokeSave(type: string, dc?: number)` -> void
