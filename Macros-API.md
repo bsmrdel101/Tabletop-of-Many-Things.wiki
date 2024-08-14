@@ -41,3 +41,5 @@
 - `getTokensByTag(tag: string)` -> Token[]
 - `Token.getAdjacentTokens()` -> Token[]
 - `Token.getTokensInMeleeReach()` -> Token[]
+- `Token.moveTo(x: number: y: number)` -> boolean
+- `Token.remove()` -> void
