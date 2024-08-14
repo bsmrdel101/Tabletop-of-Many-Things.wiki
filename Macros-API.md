@@ -24,5 +24,9 @@
 - `Creature.modifyAC(amount: number)` -> void
 - `Creature.modifyInit(amount: number)` -> void
 - `Creature.applyEffect(effect: Effect, duration?: number)` -> void
-- `Creature.invokeSave(type: string, dc?: number)` -> boolean
-- `Creature.invokeCheck(type: string, dc?: number)` -> boolean
+- `Creature.invokeSave(type: string, dc: number)` -> boolean
+- `Creature.invokeCheck(type: string, dc: number)` -> boolean
+- `Creature.giveItem(item: Item, qty?: number = 1)` -> void
+- `Creature.removeItem(item: Item, qty?: number = 1)` -> void
+- `Creature.giveCurrency(type: string, amount: number)` -> void
+- `Creature.removeCurrency(type: string, amount: number)` -> boolean
