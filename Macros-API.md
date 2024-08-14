@@ -7,6 +7,7 @@
 
 # Characters
 - `getAllCharacters()` -> Character[]
+- `getCharactersByTag(tag: string)` -> Character[]
 - `getCharacter(selector: string)` -> Character
 - `Character.grantXp(amount: number)` -> void
 - `Creature.inspire(amount?: number = 1)` -> void
@@ -14,6 +15,7 @@
 
 # Creatures
 - `getAllCreatures()` -> Creature[]
+- `getCreaturesByTag(tag: string)` -> Creature[]
 - `getCreature(selector: string)` -> Creature
 - `Creature.damage(amount: number)` -> void
 - `Creature.heal(amount: number)` -> void
@@ -36,3 +38,6 @@
 
 - `getAllTokens()` -> Token[]
 - `getTokensAtCoord(x: number, y: number)` -> Token[]
+- `getTokensByTag(tag: string)` -> Token[]
+- `Token.getAdjacentTokens()` -> Token[]
+- `Token.getTokensInMeleeReach()` -> Token[]
