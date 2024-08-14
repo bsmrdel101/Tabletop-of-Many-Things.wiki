@@ -43,3 +43,15 @@
 - `Token.getTokensInMeleeReach()` -> Token[]
 - `Token.moveTo(x: number: y: number)` -> boolean
 - `Token.remove()` -> void
+- `changeMap(name: string)` -> void
+
+
+# Chat
+
+- `sendMsg(content: string, sender?: string)` -> void
+- `User.sendMsg(content: string, sender?: string)` -> void
+
+
+# Dice Box
+
+- `roll(amount: number, type: 4 | 6 | 8 | 10 | 12 | 20 | 100, mod?: number)` -> Roll
