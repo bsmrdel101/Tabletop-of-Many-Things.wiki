@@ -30,3 +30,9 @@
 - `Creature.removeItem(item: Item, qty?: number = 1)` -> void
 - `Creature.giveCurrency(type: string, amount: number)` -> void
 - `Creature.removeCurrency(type: string, amount: number)` -> boolean
+
+
+# Board
+
+- `getAllTokens()` -> Token[]
+- `getTokensAtCoord(x: number, y: number)` -> Token[]
