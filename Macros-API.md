@@ -55,3 +55,4 @@
 # Dice Box
 
 - `roll(amount: number, type: 4 | 6 | 8 | 10 | 12 | 20 | 100, mod?: number)` -> Roll
+- `hiddenRoll(amount: number, type: 4 | 6 | 8 | 10 | 12 | 20 | 100, mod?: number)` -> Roll
