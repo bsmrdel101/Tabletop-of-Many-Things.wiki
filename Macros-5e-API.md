@@ -37,6 +37,12 @@
 - `Creature.attack(name: string, target?: Creature)` -> void
 
 
+# NPC
+- `getAllNpcs()` -> Creature
+- `getNpcsByTag(tag: string)` -> Creature[]
+- `NPC.changeTeam(team: string)` -> void
+
+
 # Board
 
 - `getAllTokens()` -> Token[]
