@@ -28,10 +28,13 @@
 - `Creature.applyEffect(effect: Effect, duration?: number)` -> void
 - `Creature.invokeSave(type: string, dc: number)` -> boolean
 - `Creature.invokeCheck(type: string, dc: number)` -> boolean
+- `Creature.invokeSkillCheck(type: string, dc: number)` -> boolean
 - `Creature.giveItem(item: Item, qty?: number = 1)` -> void
 - `Creature.removeItem(item: Item, qty?: number = 1)` -> void
 - `Creature.giveCurrency(type: string, amount: number)` -> void
 - `Creature.removeCurrency(type: string, amount: number)` -> boolean
+- `Creature.rollInit()` -> void
+- `Creature.attack(name: string, target?: Creature)` -> void
 
 
 # Board
@@ -56,3 +59,17 @@
 
 - `roll(amount: number, type: 4 | 6 | 8 | 10 | 12 | 20 | 100, mod?: number)` -> Roll
 - `hiddenRoll(amount: number, type: 4 | 6 | 8 | 10 | 12 | 20 | 100, mod?: number)` -> Roll
+
+
+# Initiative Tracker
+
+- `getInitOrder()` -> Creature[]
+- `rerollInit()` -> void
+- `Creature.setInit(value: number)` -> void
+- `nextRound()` -> void
+- `prevRound()` -> void
+- `nextTurn()` -> void
+- `prevTurn()` -> void
+- `clearInit()` -> void
+- `cleanInit()` -> void
+- `endInit()` -> void
