@@ -1,3 +1,5 @@
+~ = DM only
+
 # Game
 - `getGame()` -> Game
 - `getUsers()` -> User[]
@@ -52,7 +54,7 @@
 - `Token.getTokensInMeleeReach()` -> Token[]
 - `Token.moveTo(x: number: y: number)` -> boolean
 - `Token.remove()` -> void
-- `changeMap(name: string)` -> void
+- ~ `changeMap(name: string)` -> void
 
 
 # Chat
@@ -70,12 +72,12 @@
 # Initiative Tracker
 
 - `getInitOrder()` -> Creature[]
-- `rerollInit()` -> void
+- ~ `rerollInit()` -> void
 - `Creature.setInit(value: number)` -> void
-- `nextRound()` -> void
-- `prevRound()` -> void
+- ~ `nextRound()` -> void
+- ~ `prevRound()` -> void
 - `nextTurn()` -> void
 - `prevTurn()` -> void
-- `clearInit()` -> void
-- `cleanInit()` -> void
-- `endInit()` -> void
+- ~ `clearInit()` -> void
+- ~ `cleanInit()` -> void
+- ~ `endInit()` -> void
