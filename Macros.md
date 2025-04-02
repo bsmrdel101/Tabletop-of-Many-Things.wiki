@@ -1,4 +1,4 @@
-Macros are small automated systems that users can create for their game. You can write them with a small scripting language I made called Mithril.
+Macros are small automated systems that users can create for their game. You can write them with a small scripting language called Mithril.
 
 ## Variables
 ```js
