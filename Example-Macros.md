@@ -92,6 +92,7 @@ while (i < targets.length) {
 creature.vars.layOnHandsPool -= btn.data.amount;
 ```
 You can also create a macro to reset the layOnHandsPool on a long rest.
+(Or add a feature that allows variables to be reset on long rest)
 ```js
 params: creature
 <onLongRest:player.class("paladin")>
