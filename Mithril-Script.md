@@ -48,16 +48,28 @@ for (var i = 0; i < item_names; i++) {
 ***
 
 # Triggers
-Mithril is an event driven language, triggers will execute your code when a certain event occurs.
+Mithril is an event driven language, event handlers will execute when a certain trigger occurs.
+Each event has it's own **context** associated with it.
 - `OnLoad`
+- `OnPlayerJoin`
+- `OnPlayerLeave`
+- `OnDeath`
+- `OnPlayerDeath`
+- `OnRoundStart`
+- `OnTurnStart`
 - `BeforeRoll`
 - `AfterRoll`
 - `BeforeAtk`
 - `AfterAtk`
-- `OnDmg`
+- `BeforeDmg`
+- `AfterDmg`
+
 ```js
-trigger OnHit(ctx) {
-  var damage = calculateDamage(ctx.weapon, ctx.attacker);
-  ctx.target.damage(damage);
+event BeforeDmg(ctx) {
+  ctx.dmg = ctx.dmg / 2;
 }
 ```
+
+# Built-in Methods
+
+# Examples
