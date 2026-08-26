@@ -1,0 +1,44 @@
+# Basic Syntax
+## Variables
+```js
+var my_name = "Steve";
+var hp = 45;
+var dead = false;
+var item_names = ["Apple", "Sword", "Dagger"];
+var item = {name: "Gold", qty: 100};
+```
+
+## Conditions
+```
+||   ->   OR
+&&   ->   AND
+==   ->   IS EQUAL
+<    ->   LESS THAN
+>    ->   GREATER THAN
+<=   ->   LESS THAN OR EQUAL
+>=   ->   GREATER THAN OR EQUAL
+```
+```js
+var num1 = 10;
+var num2 = 5;
+
+if (num1 + num2 == 15) {
+  print "result is 15";
+} else {
+  print "result is not 15";
+}
+```
+
+## Functions
+```js
+fn sum(num1, num2) {
+  return num1 + num2;
+}
+```
+
+## Loops
+```js
+for (var i = 0; i < item_names; i++) {
+  print item_names[i];
+}
+```
