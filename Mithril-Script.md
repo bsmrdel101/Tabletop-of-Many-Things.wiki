@@ -72,13 +72,29 @@ event BeforeDmg(ctx) {
 ```
 
 # Built-in Methods
-- `reroll(times?: number)`
+## exit
+- `exit()`
 
-# Examples
+Immediately stops execution.
 
-## Great Weapon Master Feat
+## reroll
 ```js
+reroll(times?: number = 1, type?: string = "HIGH") {}
+```
+
+- `reroll()`: Reroll once and take the highest result
+- `reroll(1, "LOW")`: Reroll once and take the lowest result
+- `reroll(4)`: Reroll 4 times and take the highest result
+
+*Examples*
+```py
+# Great Weapon Master Feat
+
 event BeforeDmg(ctx) {
+  if (!ctx.creature.hasFeat("Great Weapon Master")) {
+    exit();
+  }
+
   var roll = ctx.roll;
 
   for (var i = 0; i < roll.dice.length; i++) {
@@ -87,5 +103,16 @@ event BeforeDmg(ctx) {
       die.reroll();
     }
   }
+}
+```
+```py
+# Lucky Feat
+
+event AfterRoll(ctx) {
+  if (!ctx.creature.hasFeat("Lucky") || ctx.roll.rolled == 1) {
+    exit();
+  }
+
+  ctx.roll.reroll();
 }
 ```
