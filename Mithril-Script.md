@@ -71,5 +71,19 @@ event BeforeDmg(ctx) {
 ```
 
 # Built-in Methods
+- `reroll(times?: number)`
 
 # Examples
+
+## Great Weapon Master Feat
+```js
+event BeforeDmg(ctx) {
+  var roll = ctx.roll;
+  for (var i = 0; i < roll.dice.length; i++) {
+    var die = roll.dice[i];
+    if (die.total <= 2) {
+      die.reroll();
+    }
+  }
+}
+```
