@@ -57,6 +57,7 @@ Each event has it's own **context** associated with it.
 - `OnPlayerDeath`
 - `OnRoundStart`
 - `OnTurnStart`
+- `OnTokenMove`
 - `BeforeRoll`
 - `AfterRoll`
 - `BeforeAtk`
