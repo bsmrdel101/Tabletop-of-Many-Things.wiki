@@ -79,6 +79,7 @@ event BeforeDmg(ctx) {
 ```js
 event BeforeDmg(ctx) {
   var roll = ctx.roll;
+
   for (var i = 0; i < roll.dice.length; i++) {
     var die = roll.dice[i];
     if (die.total <= 2) {
