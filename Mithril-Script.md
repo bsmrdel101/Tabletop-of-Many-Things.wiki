@@ -97,10 +97,15 @@ event BeforeDmg(ctx) {
 
   var roll = ctx.roll;
 
-  for (var i = 0; i < roll.dice.length; i++) {
-    var die = roll.dice[i];
-    if (die.total <= 2) {
-      die.reroll();
+  for (var i = 0; i < roll.diceGroups.length; i++) {
+    var group = roll.diceGroups[i];
+
+    for (var j = 0; j < group.rolls.length; j++) {
+      var die = group.rolls[j];
+
+      if (die.rolled <= 2) {
+        die.reroll();
+      }
     }
   }
 }
