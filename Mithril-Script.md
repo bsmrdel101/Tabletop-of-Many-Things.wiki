@@ -1,3 +1,5 @@
+This documentation is incomplete and assumes basic programming knowledge, it's very similar to JavaScript. Viewing existing Examples and experimenting on your own will be the fastest way to learn.
+
 # Basic Syntax
 ## Variables
 ```js
