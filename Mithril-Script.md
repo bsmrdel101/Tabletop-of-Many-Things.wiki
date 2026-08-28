@@ -114,10 +114,12 @@ event BeforeDmg(ctx) {
 # Lucky Feat
 
 event AfterRoll(ctx) {
-  if (!ctx.creature.hasFeat("Lucky") || ctx.roll.rolled == 1) {
+  if (!ctx.creature.hasFeat("Lucky")) {
     exit();
   }
 
-  ctx.roll.reroll();
+  if (ctx.roll.type == 20 && ctx.roll.rolled == 1) {
+    ctx.roll.reroll();
+  }
 }
 ```
