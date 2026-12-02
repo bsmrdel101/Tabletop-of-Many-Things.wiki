@@ -79,7 +79,7 @@ Immediately stops execution.
 
 ## reroll
 ```js
-reroll(times?: number = 1, type?: string = "HIGH") {}
+reroll(times?: number = 1, type?: string = "HIGH")
 ```
 
 - `reroll()`: Reroll once and take the highest result
@@ -87,8 +87,8 @@ reroll(times?: number = 1, type?: string = "HIGH") {}
 - `reroll(4)`: Reroll 4 times and take the highest result
 
 *Examples*
-```py
-# Great Weapon Master Feat
+```js
+// Great Weapon Master Feat
 
 event BeforeDmg(ctx) {
   if (!ctx.creature.hasFeat("Great Weapon Master")) {
@@ -110,8 +110,8 @@ event BeforeDmg(ctx) {
   }
 }
 ```
-```py
-# Lucky Feat
+```js
+// Lucky Feat
 
 event AfterRoll(ctx) {
   if (!ctx.creature.hasFeat("Lucky")) {
