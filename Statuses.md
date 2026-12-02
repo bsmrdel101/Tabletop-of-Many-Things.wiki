@@ -3,7 +3,7 @@ Statuses are special modifiers applied to creatures that can modify others or th
 Statuses always have access to the "creature" variable, which is the creature data that the effect is on.
 
 # Simple Statuses
-These are shorter statuses often one line, but you can use semicolons to have multiple statuses in one line.
+These are shorter statuses often one line.
 - ADV
 - DISADV
 - GIVE_ADV
