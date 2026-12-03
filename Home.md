@@ -4,4 +4,4 @@
 
 ### [Macros 5e API](https://github.com/bsmrdel101/Tabletop-of-Many-Things/wiki/Macros-5e-API)
 
-### [Effects](https://github.com/bsmrdel101/Tabletop-of-Many-Things/wiki/Effects)
+### [Statuses](https://github.com/bsmrdel101/Tabletop-of-Many-Things/wiki/Statuses)
